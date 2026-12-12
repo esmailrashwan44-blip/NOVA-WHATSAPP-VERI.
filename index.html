@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07100b">
+<meta name="description" content="NOVA WhatsApp Number Verification Platform">
+<title>NOVA | WhatsApp Verify</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;background:#07100b;color:#f3fff7;
+font-family:Arial,sans-serif;min-height:100vh;
+}
+header{
+padding:22px 7%;display:flex;
+justify-content:space-between;align-items:center;
+border-bottom:1px solid #193324;
+}
+.logo{font-size:27px;font-weight:900;color:#19e58b;letter-spacing:3px}
+.status{font-size:12px;color:#4be7a0}
+main{max-width:1000px;margin:65px auto;padding:20px}
+.hero{text-align:center;margin-bottom:35px}
+.hero h1{font-size:clamp(30px,6vw,48px);margin:0 0 15px}
+.hero h1 span{color:#19e58b}
+.hero p{color:#8da99a;line-height:1.9;font-size:14px}
+.panel{
+max-width:550px;margin:auto;padding:28px;
+background:#101c14;border:1px solid #234832;
+border-radius:22px;box-shadow:0 20px 70px #0008;
+}
+.panel h2{text-align:center;font-size:21px}
+label{display:block;color:#a6bbae;font-size:13px;margin:22px 0 10px}
+input{
+width:100%;padding:17px;border:1px solid #315640;
+background:#07110b;color:white;border-radius:12px;
+outline:none;font-size:16px;text-align:center;
+direction:ltr;
+}
+input:focus{border-color:#19e58b}
+button{
+width:100%;padding:16px;margin-top:15px;
+border:0;border-radius:12px;background:#19e58b;
+color:#06130b;font-size:16px;font-weight:bold;
+cursor:pointer;
+}
+button:disabled{opacity:.5}
+.result{
+display:none;margin-top:22px;padding:20px;
+border:1px solid #315640;background:#09140e;
+border-radius:14px;line-height:2;
+}
+.result h3{color:#19e58b;margin:0}
+.result p{color:#b4c8bb;font-size:13px}
+.stats{
+display:grid;grid-template-columns:repeat(3,1fr);
+gap:12px;margin:30px auto;max-width:550px;
+}
+.stat{
+background:#101c14;border:1px solid #234832;
+padding:17px 8px;text-align:center;border-radius:14px;
+}
+.stat strong{display:block;color:#19e58b;font-size:23px}
+.stat span{font-size:11px;color:#91a99a}
+.notice{
+max-width:550px;margin:20px auto;
+padding:15px;background:#171b10;
+border:1px solid #514b25;border-radius:12px;
+font-size:12px;color:#d5c98a;line-height:1.9;
+}
+footer{text-align:center;padding:30px;color:#62776a;font-size:11px}
+@media(max-width:500px){
+main{margin:35px auto}
+.panel{padding:20px}
+.stats{gap:7px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">NOVA.</div>
+<div class="status">● SYSTEM ONLINE</div>
+</header>
+
+<main>
+<section class="hero">
+<h1>WHATSAPP <span>VERIFY</span></h1>
+<p>
+منصة NOVA للتحقق من أرقام الهواتف
+<br>
+تحقق من صحة الرقم واعرف المعلومات المتاحة عنه.
+</p>
+</section>
+
+<section class="panel">
+<h2>فحص رقم الهاتف</h2>
+<label for="phone">أدخل الرقم مع مفتاح الدولة</label>
+<form id="form">
+<input id="phone" type="tel"
+placeholder="+201000000000" required maxlength="30">
+<button id="submit">ابدأ الفحص الآن</button>
+</form>
+<div class="result" id="result" aria-live="polite"></div>
+</section>
+
+<section class="stats">
+<div class="stat">
+<strong id="total">0</strong>
+<span>إجمالي الفحوصات</span>
+</div>
+<div class="stat">
+<strong id="valid">0</strong>
+<span>أرقام صحيحة</span>
+</div>
+<div class="stat">
+<strong id="invalid">0</strong>
+<span>أرقام غير صحيحة</span>
+</div>
+</section>
+
+<div class="notice">
+تنبيه: فحص صحة الرقم لا يعني أنه مسجل في واتساب أو أنه غير محظور.
+لا توجد وسيلة عامة رسمية تتيح معرفة حظر أرقام الآخرين.
+</div>
+</main>
+
+<footer>
+NOVA WHATSAPP VERIFY PRO © 2026
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
